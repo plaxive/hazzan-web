@@ -1,0 +1,170 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+*,*::before,
+*::after{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   
+}
+
+:root {
+  /* =====================================================
+     COLOR SYSTEM
+     ===================================================== */
+
+  --bg-main: #0b0e14;
+  --bg-deep: #07090f;
+  --bg-surface: #141824;
+  --bg-surface-alt: #161a2b;
+
+  --accent: #4f7cff;
+  --accent-soft: rgba(79, 124, 255, 0.14);
+
+  --text-primary: #e6e8ee;
+  --text-secondary: #9aa0b4;
+  --text-muted: #6c728a;
+
+  --border-soft: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.12);
+
+  /* =====================================================
+     TYPOGRAPHY (FLUID)
+     ===================================================== */
+
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  /* Fluid type scale */
+  --text-xs: clamp(0.75rem, 0.7rem + 0.2vw, 0.8rem);
+  --text-sm: clamp(0.875rem, 0.85rem + 0.25vw, 0.95rem);
+  --text-md: clamp(1rem, 0.95rem + 0.3vw, 1.1rem);
+  --text-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-xl: clamp(2rem, 1.6rem + 1vw, 2.5rem);
+  --text-xxl: clamp(2.8rem, 2.2rem + 2vw, 3.5rem);
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --line-height-tight: 1.15;
+  --line-height-normal: 1.5;
+  --line-height-loose: 1.7;
+
+  /* =====================================================
+     LAYOUT & CONTAINERS
+     ===================================================== */
+
+  --container-max: 1200px;
+  --container-narrow: 900px;
+
+  /* Fluid horizontal padding */
+  --container-padding: clamp(1rem, 4vw, 3rem);
+
+  /* Section spacing */
+  --section-gap-sm: clamp(3rem, 6vw, 5rem);
+  --section-gap-md: clamp(5rem, 8vw, 8rem);
+  --section-gap-lg: clamp(7rem, 10vw, 12rem);
+
+  /* =====================================================
+     SPACING SYSTEM (8pt logic)
+     ===================================================== */
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  /* =====================================================
+     RADIUS
+     ===================================================== */
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* =====================================================
+     SHADOWS & DEPTH
+     ===================================================== */
+
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-medium: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --shadow-strong: 0 40px 80px rgba(0, 0, 0, 0.6);
+
+  --glow-accent: 0 0 20px rgba(79, 124, 255, 0.35);
+
+  /* =====================================================
+     ANIMATION & MOTION
+     ===================================================== */
+
+  --ease-smooth: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --transition-fast: 150ms var(--ease-smooth);
+  --transition-medium: 300ms var(--ease-smooth);
+  --transition-slow: 600ms var(--ease-smooth);
+
+  /* =====================================================
+     FUTURISTIC BACKGROUND (GLOWS)
+     ===================================================== */
+
+  --glow-rgb: 79, 124, 255;
+
+  --glow-opacity-strong: 0.14;
+  --glow-opacity-medium: 0.1;
+  --glow-opacity-soft: 0.06;
+
+  --glow-sm: 220px;
+  --glow-md: 360px;
+  --glow-lg: 520px;
+
+  --glow-blur-sm: 60px;
+  --glow-blur-md: 100px;
+  --glow-blur-lg: 140px;
+
+  --glow-drift-slow: 28s;
+  --glow-drift-medium: 22s;
+  --glow-drift-fast: 16s;
+
+  /* Atmosphere */
+  --noise-opacity: 0.035;
+  --vignette-strength: 0.55;
+
+  /* =====================================================
+     Z-INDEX SYSTEM (OPTIONAL BUT CLEAN)
+     ===================================================== */
+
+  --z-background: -1;
+  --z-base: 1;
+  --z-header: 10;
+  --z-overlay: 100;
+  --z-modal: 1000;
+}
+html{
+   scroll-behavior: smooth;
+}
+
+body{
+  background: var(--bg-deep);
+  font-family: var(--font-body);
+  z-index: var(--z-background);
+  color: var(--text-primary);
+}
+.container{
+   padding: 0 var(--container-padding);
+   margin: auto;
+}
